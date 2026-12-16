@@ -8,11 +8,11 @@ I enjoy working with data, building practical applications, and exploring how te
 
 ## 💻 Tech Stack
 
-**Languages:** Python | SQL | JavaScript | C | C++
+**Languages:** Python ⋅ SQL ⋅ JavaScript ⋅ C ⋅ C++
 
-**Web & Backend:** HTML | CSS | Node.js | AngularJS | REST APIs
+**Web & Backend:** HTML ⋅ CSS ⋅ Node.js ⋅ AngularJS ⋅ REST APIs
 
-**Data & Databases:** MySQL | Microsoft Excel | Power BI
+**Data & Databases:** MySQL ⋅ Microsoft Excel ⋅ Power BI
 
 ## 🌱 Currently Exploring
 
